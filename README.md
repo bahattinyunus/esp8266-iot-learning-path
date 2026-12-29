@@ -2,9 +2,6 @@
 
 # 🚀 ESP8266 MASTERY
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### The Ultimate IoT Learning Path
 
 ![ESP8266 Mastery Banner](assets/banner.png)
